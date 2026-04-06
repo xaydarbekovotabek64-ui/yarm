@@ -1,0 +1,77 @@
+*{
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+.rasim{
+    background: url(Снимок\ экрана\ 2026-04-06\ 134957.png) no-repeat center/cover;
+    width: 1500px;
+    height: 700px;
+    filter: blur(6px);
+    margin: auto;
+}
+h1{
+    text-align: center;
+}
+.box{
+    width: 1180px;
+    height: 392px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 150px;
+    left: 200px;
+}
+.dic{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    
+}
+.kotta{
+    padding-bottom: 40px;
+    padding-left: 20px;
+    width: 749px;
+    height: 81px;
+    border: 1px solid gray;
+    border-radius: 20px;
+}
+input{
+    width: 362px;
+    height: 50px;
+    border-radius: 20px;
+    border: 1px solid gray;
+    
+}
+.www{
+    display: flex;
+    justify-content: center;
+}
+.liner2{
+    font-family: "Cinzel", serif;
+    background : linear-gradient(
+        90deg,
+        #D4145A 0%,
+        
+        #2E3192 100%
+    );
+    padding: 20px;
+    border-radius: 30px;
+    padding-left: 50px;
+    padding-right: 50px;
+    color: aliceblue;
+    margin-left: 500px;
+    
+}
+.container {
+  display: flex;
+}
+@media (max-width: 600px) {
+  .container {
+    flex-direction: column;
+  }
+}
+@media (max-width: 900px) {
+  .container {
+    flex-wrap: wrap;
+  }
+}
